@@ -124,7 +124,7 @@ For example, a reference to the first byte, the low order bit is: <code>b[0].7</
 <table border=1 cellspacing=0 cellpadding=5 style=border-color:lime>
 
 <tr> <td colspan=1>format type code <td>value        <td> intrepretation  
-<tr><td bgcolor=lime><code style=font-size:150%>8  </code><td><td style=background-color:lime><code>if ( b[0] & 0xF8 == 08 )</code>  uses <tt>ruu.vi/404_index.html</tt> to intrepret and display
+<tr><td bgcolor=lime><code style=font-size:150%>8  </code></td><td><td style=background-color:lime><code>if ( b[0] & 0xF8 == 08 )</code>  uses <tt>ruu.vi/404_index.html</tt> to intrepret and display
         <tr><td><code>b[0].0123        <td>     &iquest;      <td>   reserved for future use
         <tr><td><code>b[0].4      <td> <tt><small>1</small></tt>    <td>   format type code  <code> ( b[0] & 0xF8 == 08 )</code>
         <tr><td><code>b[0].5        <td>     &iquest;      <td>   reserved for future use
